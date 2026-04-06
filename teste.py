@@ -110,7 +110,7 @@ def calculadora():
             elif escolha == '2':
                 resultado = num1 - num2
                 print(f"{num1} - {num2} = {resultado}")
-
+                
             elif escolha == '3':
                 resultado = num1 * num2
                 print(f"{num1} * {num2} = {resultado}")
